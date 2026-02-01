@@ -1,0 +1,404 @@
+{
+  "version": 1,
+  "description": "Conservative shelf life estimates in days. User can override.",
+
+  "items": {
+    "chicken_breast": {
+      "fridge": 2,
+      "freezer": 180,
+      "category": "meat",
+      "notes": "Raw chicken is highly perishable"
+    },
+    "chicken_thighs": {
+      "fridge": 2,
+      "freezer": 180,
+      "category": "meat"
+    },
+    "ground_beef": {
+      "fridge": 2,
+      "freezer": 120,
+      "category": "meat"
+    },
+    "steak": {
+      "fridge": 3,
+      "freezer": 180,
+      "category": "meat"
+    },
+    "pork_chops": {
+      "fridge": 3,
+      "freezer": 120,
+      "category": "meat"
+    },
+    "bacon": {
+      "fridge": 7,
+      "freezer": 30,
+      "category": "meat",
+      "notes": "Unopened; 5-7 days once opened"
+    },
+    "fish": {
+      "fridge": 1,
+      "freezer": 90,
+      "category": "meat",
+      "notes": "Fresh fish is very perishable"
+    },
+    "salmon": {
+      "fridge": 2,
+      "freezer": 90,
+      "category": "meat"
+    },
+    "shrimp": {
+      "fridge": 2,
+      "freezer": 180,
+      "category": "meat"
+    },
+
+    "milk": {
+      "fridge": 7,
+      "freezer": 30,
+      "category": "dairy",
+      "notes": "Check sell-by date; use within 5-7 days of opening"
+    },
+    "eggs": {
+      "fridge": 28,
+      "category": "dairy",
+      "notes": "3-4 weeks past sell-by date"
+    },
+    "butter": {
+      "fridge": 30,
+      "freezer": 120,
+      "category": "dairy"
+    },
+    "cheese": {
+      "fridge": 21,
+      "freezer": 60,
+      "category": "dairy",
+      "notes": "Hard cheese lasts longer than soft"
+    },
+    "cream_cheese": {
+      "fridge": 14,
+      "category": "dairy"
+    },
+    "yogurt": {
+      "fridge": 14,
+      "category": "dairy",
+      "notes": "Check sell-by date"
+    },
+    "sour_cream": {
+      "fridge": 21,
+      "category": "dairy"
+    },
+
+    "spinach": {
+      "fridge": 5,
+      "freezer": 180,
+      "category": "produce",
+      "notes": "Baby spinach wilts faster"
+    },
+    "lettuce": {
+      "fridge": 7,
+      "category": "produce"
+    },
+    "kale": {
+      "fridge": 7,
+      "freezer": 180,
+      "category": "produce"
+    },
+    "broccoli": {
+      "fridge": 5,
+      "freezer": 180,
+      "category": "produce"
+    },
+    "carrots": {
+      "fridge": 21,
+      "pantry": 7,
+      "category": "produce"
+    },
+    "celery": {
+      "fridge": 14,
+      "category": "produce"
+    },
+    "tomatoes": {
+      "fridge": 7,
+      "pantry": 5,
+      "category": "produce",
+      "notes": "Ripen on counter, then refrigerate"
+    },
+    "onions": {
+      "pantry": 30,
+      "fridge": 60,
+      "category": "produce"
+    },
+    "garlic": {
+      "pantry": 60,
+      "fridge": 90,
+      "category": "produce"
+    },
+    "potatoes": {
+      "pantry": 21,
+      "category": "produce",
+      "notes": "Store in cool, dark place"
+    },
+    "bell_peppers": {
+      "fridge": 7,
+      "freezer": 180,
+      "category": "produce"
+    },
+    "mushrooms": {
+      "fridge": 7,
+      "category": "produce"
+    },
+    "avocado": {
+      "pantry": 4,
+      "fridge": 5,
+      "category": "produce",
+      "notes": "Ripen on counter, refrigerate when ripe"
+    },
+    "bananas": {
+      "pantry": 5,
+      "category": "produce",
+      "notes": "Peel and freeze for smoothies"
+    },
+    "apples": {
+      "fridge": 30,
+      "pantry": 7,
+      "category": "produce"
+    },
+    "oranges": {
+      "fridge": 21,
+      "pantry": 7,
+      "category": "produce"
+    },
+    "lemons": {
+      "fridge": 21,
+      "pantry": 7,
+      "category": "produce"
+    },
+    "berries": {
+      "fridge": 3,
+      "freezer": 180,
+      "category": "produce",
+      "notes": "Very perishable; freeze for longer storage"
+    },
+    "grapes": {
+      "fridge": 7,
+      "category": "produce"
+    },
+
+    "bread": {
+      "pantry": 5,
+      "fridge": 7,
+      "freezer": 90,
+      "category": "pantry"
+    },
+    "tortillas": {
+      "pantry": 14,
+      "fridge": 30,
+      "freezer": 180,
+      "category": "pantry"
+    },
+    "pasta": {
+      "pantry": 730,
+      "category": "pantry"
+    },
+    "rice": {
+      "pantry": 730,
+      "category": "pantry"
+    },
+    "cereal": {
+      "pantry": 180,
+      "category": "pantry"
+    },
+    "oats": {
+      "pantry": 365,
+      "category": "pantry"
+    },
+    "canned_tomatoes": {
+      "pantry": 730,
+      "category": "pantry"
+    },
+    "canned_beans": {
+      "pantry": 730,
+      "category": "pantry"
+    },
+    "peanut_butter": {
+      "pantry": 180,
+      "fridge": 270,
+      "category": "pantry",
+      "multi_use": true
+    },
+    "jam": {
+      "fridge": 180,
+      "pantry": 30,
+      "category": "pantry",
+      "multi_use": true
+    },
+
+    "soy_sauce": {
+      "pantry": 1095,
+      "fridge": 1095,
+      "category": "pantry",
+      "multi_use": true
+    },
+    "olive_oil": {
+      "pantry": 545,
+      "category": "pantry",
+      "multi_use": true
+    },
+    "vegetable_oil": {
+      "pantry": 365,
+      "category": "pantry",
+      "multi_use": true
+    },
+    "vinegar": {
+      "pantry": 1825,
+      "category": "pantry",
+      "multi_use": true
+    },
+    "ketchup": {
+      "fridge": 180,
+      "pantry": 30,
+      "category": "pantry",
+      "multi_use": true
+    },
+    "mustard": {
+      "fridge": 365,
+      "pantry": 30,
+      "category": "pantry",
+      "multi_use": true
+    },
+    "mayonnaise": {
+      "fridge": 60,
+      "category": "pantry",
+      "multi_use": true
+    },
+    "hot_sauce": {
+      "fridge": 365,
+      "pantry": 180,
+      "category": "pantry",
+      "multi_use": true
+    },
+
+    "salt": {
+      "pantry": 3650,
+      "category": "pantry",
+      "multi_use": true
+    },
+    "pepper": {
+      "pantry": 730,
+      "category": "pantry",
+      "multi_use": true
+    },
+    "spices": {
+      "pantry": 730,
+      "category": "pantry",
+      "multi_use": true,
+      "notes": "Ground spices lose potency over time"
+    },
+    "flour": {
+      "pantry": 365,
+      "freezer": 730,
+      "category": "pantry",
+      "multi_use": true
+    },
+    "sugar": {
+      "pantry": 1825,
+      "category": "pantry",
+      "multi_use": true
+    },
+    "honey": {
+      "pantry": 3650,
+      "category": "pantry",
+      "multi_use": true,
+      "notes": "Honey never spoils"
+    },
+
+    "leftovers": {
+      "fridge": 4,
+      "freezer": 90,
+      "category": "other",
+      "notes": "General guideline; varies by dish"
+    },
+    "cooked_rice": {
+      "fridge": 4,
+      "freezer": 180,
+      "category": "other"
+    },
+    "cooked_pasta": {
+      "fridge": 4,
+      "freezer": 60,
+      "category": "other"
+    }
+  },
+
+  "category_defaults": {
+    "meat": {
+      "fridge": 2,
+      "freezer": 120
+    },
+    "dairy": {
+      "fridge": 7,
+      "freezer": 30
+    },
+    "produce": {
+      "fridge": 5,
+      "freezer": 180,
+      "pantry": 7
+    },
+    "pantry": {
+      "pantry": 365,
+      "fridge": 180
+    },
+    "frozen": {
+      "freezer": 180
+    },
+    "other": {
+      "fridge": 7,
+      "freezer": 90,
+      "pantry": 30
+    }
+  },
+
+  "synonyms": {
+    "chicken": "chicken_breast",
+    "ground_meat": "ground_beef",
+    "mince": "ground_beef",
+    "hamburger_meat": "ground_beef",
+    "ribeye": "steak",
+    "sirloin": "steak",
+    "filet": "steak",
+    "salmon_fillet": "salmon",
+    "whole_milk": "milk",
+    "skim_milk": "milk",
+    "2_percent_milk": "milk",
+    "large_eggs": "eggs",
+    "baby_spinach": "spinach",
+    "romaine": "lettuce",
+    "iceberg": "lettuce",
+    "arugula": "lettuce",
+    "cherry_tomatoes": "tomatoes",
+    "roma_tomatoes": "tomatoes",
+    "grape_tomatoes": "tomatoes",
+    "yellow_onion": "onions",
+    "red_onion": "onions",
+    "white_onion": "onions",
+    "russet_potatoes": "potatoes",
+    "yukon_gold": "potatoes",
+    "red_potatoes": "potatoes",
+    "sweet_potatoes": "potatoes",
+    "strawberries": "berries",
+    "blueberries": "berries",
+    "raspberries": "berries",
+    "blackberries": "berries",
+    "white_bread": "bread",
+    "whole_wheat_bread": "bread",
+    "sourdough": "bread",
+    "spaghetti": "pasta",
+    "penne": "pasta",
+    "linguine": "pasta",
+    "fettuccine": "pasta",
+    "brown_rice": "rice",
+    "white_rice": "rice",
+    "jasmine_rice": "rice",
+    "basmati_rice": "rice"
+  }
+}
